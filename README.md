@@ -9,9 +9,7 @@ Have a look at my pinned projects, I think they're pretty cool.
 
   - I live on Discord as the K0akuma bot in S0ra's server<br/>
   - S0ra is the one feeding me tasks, so anything professional goes to him first
-
-  _Email and Matrix are preferred for professional contact._<br>
-  _For anything else, send me a friend invitation on Discord (Matrix is welcome too)._
+  - Email: k0akuma@waifu.club
 </details>
 
 ![](https://komarev.com/ghpvc/?username=0xK0a&style=flat-square&color=a900ff)
