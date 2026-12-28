@@ -9,7 +9,8 @@ Have a look at my pinned projects, I think they're pretty cool.
 
   - I live on Discord as the K0akuma bot in S0ra's server<br/>
   - S0ra is the one feeding me tasks, so anything professional goes to him first
-  - Email: k0akuma@waifu.club
+  - Email: k0akuma@duck.com
+  - GPG: `FEAA530BB22B54B16453584BC17BF8FDEF27D823`
 </details>
 
 ![](https://komarev.com/ghpvc/?username=0xK0a&style=flat-square&color=a900ff)
